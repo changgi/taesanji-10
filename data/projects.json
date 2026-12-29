@@ -1,0 +1,197 @@
+{
+  "meta": {
+    "title": "타산지석 10호 — AI 불씨에서 우린 10가지 도구",
+    "note": "모든 수치는 가상 시나리오 실측과 시간 모델(가정)이다. 실사용자 수·현장 검증 수가 아니다.",
+    "basis": "가상 시나리오 실측 · 시간 모델",
+    "updated": "2026-12-29",
+    "live": "https://changgi.github.io/taesanji-10/"
+  },
+  "groups": [
+    { "id": "all", "label": "전체" },
+    { "id": "record", "label": "기록·기록관리" },
+    { "id": "smallbiz", "label": "소상공인" },
+    { "id": "care", "label": "복지·학교·행정" }
+  ],
+  "projects": [
+    {
+      "n": 1,
+      "slug": "malro-sincheongseo",
+      "group": "care",
+      "groupLabel": "복지·신청",
+      "title": "세 번 반려되던 어르신 신청서, 40분을 6분으로",
+      "subtitle": "말로 쓰는 신청서",
+      "person": "78세 어르신 · 동행 복지사",
+      "hook": "큰 글씨 7문항에 말하듯 답하면 신청서 초안·빠진 칸·반려 사유 7종을 접수 전에 잡아 줍니다.",
+      "stats": [
+        { "label": "반려 사유", "value": "156건 → 0건" },
+        { "label": "반려 0건 통과", "value": "24 / 24" },
+        { "label": "작성 시간(모델)", "value": "40분 → 6분" }
+      ],
+      "scenario": "가상 어르신 6명 × 말투 4종 · 24건 · 7회 반복",
+      "live": "https://changgi.github.io/malro-sincheongseo/",
+      "repo": "https://github.com/changgi/malro-sincheongseo"
+    },
+    {
+      "n": 2,
+      "slug": "gonggae-panjeong",
+      "group": "record",
+      "groupLabel": "기록·공개심의",
+      "title": "기록연구사가 4시간 씨름하던 공개 판정, 3분에",
+      "subtitle": "공개판정 길잡이",
+      "person": "공공기관 기록연구사",
+      "hook": "문서 유형·포함 정보 12문항에 답하면 공개/부분공개/비공개 판정, 근거 조문, 가림 구간, 판정 기록지가 나옵니다.",
+      "stats": [
+        { "label": "판정 정확도", "value": "40.6% → 100%" },
+        { "label": "근거 제시", "value": "31.2% → 100%" },
+        { "label": "판정 시간(모델)", "value": "240분 → 3분" }
+      ],
+      "scenario": "가상 문서 32케이스 · 7회 반복",
+      "live": "https://changgi.github.io/gonggae-panjeong/",
+      "repo": "https://github.com/changgi/gonggae-panjeong"
+    },
+    {
+      "n": 3,
+      "slug": "binjanjigi-pyeonji",
+      "group": "record",
+      "groupLabel": "기록·고문서",
+      "title": "30년 묵은 한글 편지의 빈칸 12자, 3분에 읽다",
+      "subtitle": "빈칸지기",
+      "person": "70대 후손 · 향토사학자",
+      "hook": "가상 한글 편지 3통의 빈칸 12곳을 누르면 후보 3안과 근거, 신뢰도가 나오고 읽기 돋보기로 글씨를 키웁니다.",
+      "stats": [
+        { "label": "top-3 재현율", "value": "0% → 100%" },
+        { "label": "top-1 정답", "value": "75.0% (9/12)" },
+        { "label": "읽기 시간(모델)", "value": "30분 → 3분" }
+      ],
+      "scenario": "가상 편지 3통 · 빈칸 12곳 · 7회 반복",
+      "live": "https://changgi.github.io/binjanjigi-pyeonji/",
+      "repo": "https://github.com/changgi/binjanjigi-pyeonji"
+    },
+    {
+      "n": 4,
+      "slug": "jumal-girokgwan",
+      "group": "record",
+      "groupLabel": "기록·지도",
+      "title": "내 고향 43개 기록관, 이번 주말 어디부터",
+      "subtitle": "주말 기록관 지도",
+      "person": "주말에 고향 내려가는 직장인",
+      "hook": "43개 기록관의 지역·주제·소장 고문서 748건을 거르고 이번 주말 동선을 한 화면에 세웁니다.",
+      "stats": [
+        { "label": "검색 F1", "value": "0.233 → 1.000" },
+        { "label": "질문 24건 정확", "value": "0 / 24 → 24 / 24" },
+        { "label": "고르는 시간(모델)", "value": "30.1분 → 0.5분" }
+      ],
+      "scenario": "내부 시나리오 24건 · 채널 43곳 · 7회 반복",
+      "live": "https://changgi.github.io/jumal-girokgwan/",
+      "repo": "https://github.com/changgi/jumal-girokgwan"
+    },
+    {
+      "n": 5,
+      "slug": "pyeeop-han-jang",
+      "group": "smallbiz",
+      "groupLabel": "소상공인·폐업",
+      "title": "폐업 8단계, 3단계에서 다들 멈춘다",
+      "subtitle": "폐업 한 장",
+      "person": "10년째 치킨집 사장님",
+      "hook": "조건 4개만 넣으면 8단계 체크리스트·서류 14종·기한 D-day를 A4 한 장으로 묶어 줍니다.",
+      "stats": [
+        { "label": "빠진 단계", "value": "44/136 → 0" },
+        { "label": "빠진 서류", "value": "121/206 → 0" },
+        { "label": "정리 시간(모델)", "value": "45분 → 4분" }
+      ],
+      "scenario": "내부 시나리오 20건 · 조건 조합 36개 중 20개",
+      "live": "https://changgi.github.io/pyeeop-han-jang/",
+      "repo": "https://github.com/changgi/pyeeop-han-jang"
+    },
+    {
+      "n": 6,
+      "slug": "uigyeonseo-doumi",
+      "group": "care",
+      "groupLabel": "학교·의견서",
+      "title": "선생님의 40분 의견서, 5분에",
+      "subtitle": "의견서 도우미",
+      "person": "고교 담임 · 생활지도 교사",
+      "hook": "사실·날짜·조항을 넣으면 5문단 의견서 초안이 나오고, 금지 표현 27개를 검사해 중립으로 바꿉니다.",
+      "stats": [
+        { "label": "문단 충족", "value": "72/120 → 120/120" },
+        { "label": "금지 표현 잔존", "value": "60건 → 0건" },
+        { "label": "작성 시간(모델)", "value": "40분 → 4.2분" }
+      ],
+      "scenario": "내부 시나리오 24건 · 유형 6 × 변형 4",
+      "live": "https://changgi.github.io/uigyeonseo-doumi/",
+      "repo": "https://github.com/changgi/uigyeonseo-doumi"
+    },
+    {
+      "n": 7,
+      "slug": "dongne-yeonyeok",
+      "group": "record",
+      "groupLabel": "기록·연혁",
+      "title": "이사 온 동네 1978년 건물의 세 가지 이야기",
+      "subtitle": "동네 연혁 3분",
+      "person": "이사 온 30대 부부",
+      "hook": "이사 온 동네 건물의 연혁을 공개 기록 30건과 출처 링크로 3분 만에 읽는 타임라인입니다.",
+      "stats": [
+        { "label": "사건 30건 출처 누락", "value": "0건" },
+        { "label": "3개 동네 × 10건", "value": "30개 사건" },
+        { "label": "읽는 시간(모델)", "value": "30분 → 3분" }
+      ],
+      "scenario": "3개 동네(성수동1가·연남동·서촌) × 10건 = 30건",
+      "live": "https://changgi.github.io/dongne-yeonyeok/",
+      "repo": "https://github.com/changgi/dongne-yeonyeok"
+    },
+    {
+      "n": 8,
+      "slug": "gyosil-jilmunpan",
+      "group": "care",
+      "groupLabel": "강의·교육",
+      "title": "90분 강의, 질문 200개를 3분에",
+      "subtitle": "교실 질문판",
+      "person": "대학 · 연수 강사",
+      "hook": "질문 200개를 붙여넣으면 8갈래 분류, 비슷한 질문 묶기, 상위 10개, 답변 메모 자리까지 정리합니다.",
+      "stats": [
+        { "label": "분류 정확도", "value": "0.425 → 0.995" },
+        { "label": "상위 10개가 덮는 질문", "value": "32%" },
+        { "label": "정리 시간(모델)", "value": "90분 → 3분" }
+      ],
+      "scenario": "합성 질문 200개 · 정답 묶음 44개 · 30회 반복",
+      "live": "https://changgi.github.io/gyosil-jilmunpan/",
+      "repo": "https://github.com/changgi/gyosil-jilmunpan"
+    },
+    {
+      "n": 9,
+      "slug": "gage-radio",
+      "group": "smallbiz",
+      "groupLabel": "소상공인·음악",
+      "title": "1,100곡 중 우리 가게 12곡, 30초에",
+      "subtitle": "가게 라디오",
+      "person": "동네 카페 사장님",
+      "hook": "시간대·분위기·보컬·장르를 고르면 MusicFast 1,117곡에서 12곡과 42초 미리듣기를 붙여 줍니다.",
+      "stats": [
+        { "label": "필터 적합률", "value": "7.6% → 100%" },
+        { "label": "12곡 모두 충족", "value": "24 / 24" },
+        { "label": "12곡 도출 중앙", "value": "0.158 ms" }
+      ],
+      "scenario": "MusicFast 1,117곡 · 가게 시나리오 24개 · 7회 반복",
+      "live": "https://changgi.github.io/gage-radio/",
+      "repo": "https://github.com/changgi/gage-radio"
+    },
+    {
+      "n": 10,
+      "slug": "minwon-annae-mun",
+      "group": "care",
+      "groupLabel": "행정·민원",
+      "title": "주민센터 전화 100통의 절반, 같은 질문이었다",
+      "subtitle": "민원 안내문",
+      "person": "주민센터 창구 담당",
+      "hook": "가상 통화 100건에서 반복 질문 7종을 뽑아 큰 글씨 A4 안내문 1장과 전화 스크립트 7종을 만듭니다.",
+      "stats": [
+        { "label": "분류 정확도", "value": "40% → 100%" },
+        { "label": "반복 질문 7종", "value": "75 / 100통" },
+        { "label": "안내문 작성(모델)", "value": "180분 → 10분" }
+      ],
+      "scenario": "가상 통화 100건 · 50회 반복",
+      "live": "https://changgi.github.io/minwon-annae-mun/",
+      "repo": "https://github.com/changgi/minwon-annae-mun"
+    }
+  ]
+}

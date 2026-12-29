@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.verify/
+docs/ui-craft-live.json
+docs/screenshots/e2e-results-live.json
+.DS_Store

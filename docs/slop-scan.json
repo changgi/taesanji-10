@@ -1,0 +1,56 @@
+{
+  "version": "1.0.0",
+  "root": "/workspace/repos/taesanji-10",
+  "files": 3,
+  "findings": [
+    {
+      "id": "D1",
+      "pass": 7,
+      "tier": "info",
+      "sign": "알약(pill) 반지름",
+      "fix": "크기별 반지름(버튼 8~10 · 카드 12~16 · 패널 14~20), 중첩은 outer−padding",
+      "file": "/workspace/repos/taesanji-10/app/styles.css",
+      "line": 73,
+      "evidence": "display: inline-block; margin: 0 0 14px; padding: 6px 14px; border-radius: 999px;"
+    },
+    {
+      "id": "D1",
+      "pass": 7,
+      "tier": "info",
+      "sign": "알약(pill) 반지름",
+      "fix": "크기별 반지름(버튼 8~10 · 카드 12~16 · 패널 14~20), 중첩은 outer−padding",
+      "file": "/workspace/repos/taesanji-10/app/styles.css",
+      "line": 99,
+      "evidence": "min-height: 44px; padding: 8px 16px; border-radius: 999px;"
+    },
+    {
+      "id": "D1",
+      "pass": 7,
+      "tier": "info",
+      "sign": "알약(pill) 반지름",
+      "fix": "크기별 반지름(버튼 8~10 · 카드 12~16 · 패널 14~20), 중첩은 outer−padding",
+      "file": "/workspace/repos/taesanji-10/app/styles.css",
+      "line": 121,
+      "evidence": "padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line);"
+    }
+  ],
+  "counts": {
+    "fail": 0,
+    "warn": 0,
+    "info": 3
+  },
+  "by_id": {
+    "D1": 3
+  },
+  "passes": {
+    "1": "Spacing",
+    "2": "Color",
+    "3": "Icons",
+    "4": "Copy",
+    "5": "Type",
+    "6": "Layout",
+    "7": "Details",
+    "8": "Visuals",
+    "9": "Motion"
+  }
+}
