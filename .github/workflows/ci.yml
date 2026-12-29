@@ -1,0 +1,61 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: 단위 시험 · 문서 수치 대조 · 화면 200
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: 저장소 받기
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0          # gitleaks 가 커밋 이력을 본다
+
+      - name: 시크릿 스캔 (gitleaks)
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Python 3.12 설정
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 구문 검사
+        run: |
+          python3 -m py_compile scripts/check_http.py scripts/verify_doc_sync.py scripts/make_og.py tests/test_projects.py tests/e2e_ui.py tests/ui_audit.py
+
+      - name: 단위 시험
+        run: python3 -m unittest discover -s tests -p "test_*.py" -v
+
+      - name: 문서 수치 대조
+        run: python3 scripts/verify_doc_sync.py --gate
+
+      - name: 정적 서버 200 확인
+        run: |
+          python3 -m http.server 8810 --bind 127.0.0.1 &
+          SERVER_PID=$!
+          for i in $(seq 1 50); do
+            if curl -sf http://127.0.0.1:8810/index.html > /dev/null; then break; fi
+            sleep 0.2
+          done
+          test "$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8810/)" = "200"
+          test "$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8810/app/styles.css)" = "200"
+          test "$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8810/app/app.js)" = "200"
+          curl -s http://127.0.0.1:8810/data/projects.json | python3 -c "import json,sys; d=json.load(sys.stdin); assert len(d['projects'])==10; print('projects', len(d['projects']))"
+          kill $SERVER_PID
