@@ -9,7 +9,7 @@
 | 단위 시험 | `python3 -m unittest discover -s tests -p "test_*.py"` | 12개 통과 |
 | 문서 수치 대조 | `python3 scripts/verify_doc_sync.py --gate` | 60/60 통과 · 어긋남 0 |
 | 화면 E2E (Chromium) | `LD_LIBRARY_PATH=/workspace/pwlibs python3 tests/e2e_ui.py --base http://127.0.0.1:8810 --shots docs/screenshots` | 93/93 통과 |
-| 화면 품질 점검 | `LD_LIBRARY_PATH=/workspace/pwlibs python3 tests/ui_audit.py --base http://127.0.0.1:8810 --out docs/ui-craft-local.json` | 31/31 · 100.0 A+ |
+| 화면 품질 점검 | `LD_LIBRARY_PATH=/workspace/pwlibs python3 tests/ui_audit.py --base http://127.0.0.1:8810 --out docs/ui-audit-local.json` | 31/31 · 100.0 A+ |
 | ui-craft harness (로컬) | `python3 ui-craft-harness/scripts/audit_ui_craft.py --url http://127.0.0.1:8810/ --gate --json docs/ui-craft-local.json` | 100.0 A+ · core 6/6 · ext 9/9 · gate 통과 |
 | ui-craft harness (라이브) | `python3 ui-craft-harness/scripts/audit_ui_craft.py --url https://changgi.github.io/taesanji-10/ --gate --json docs/ui-craft-live.json` | 100.0 A+ · core 6/6 · ext 9/9 · gate 통과 |
 | 화면 E2E (라이브) | `python3 tests/e2e_ui.py --base https://changgi.github.io/taesanji-10 --json docs/screenshots/e2e-results-live.json` | 93/93 통과 |

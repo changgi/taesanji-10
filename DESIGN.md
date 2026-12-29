@@ -7,7 +7,7 @@
 - 소나무(주): `--pine #1f3a32`, `--pine-2 #2c5347` — 제목·단추·칩 선택.
 - 감(강조): `--persimmon #b4532a`, `--persimmon-ink #87391a` — 번호·링크·실측 근거 줄.
 - 테두리 `--line #d6cab4`, 초점 `--focus #0b4f9c`.
-- 대비: 본문·보조글·배지·단추 모두 WCAG AA 4.5:1 이상(실측 최저는 `docs/ui-craft-local.json`의 contrast_rows).
+- 대비: 본문·보조글·배지·단추 모두 WCAG AA 4.5:1 이상(실측 최저는 `docs/ui-audit-local.json`의 contrast_rows).
 
 ## 글꼴 (typography)
 

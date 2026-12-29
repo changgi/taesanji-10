@@ -53,7 +53,7 @@ python3 -m unittest discover -s tests -p "test_*.py"   # 단위 시험
 python3 scripts/verify_doc_sync.py --gate              # 문서 수치 대조
 python3 -m http.server 8810 --bind 127.0.0.1           # 로컬에서 화면 열기
 LD_LIBRARY_PATH=/workspace/pwlibs python3 tests/e2e_ui.py --base http://127.0.0.1:8810 --shots docs/screenshots
-LD_LIBRARY_PATH=/workspace/pwlibs python3 tests/ui_audit.py --base http://127.0.0.1:8810 --out docs/ui-craft-local.json
+LD_LIBRARY_PATH=/workspace/pwlibs python3 tests/ui_audit.py --base http://127.0.0.1:8810 --out docs/ui-audit-local.json
 LD_LIBRARY_PATH=/workspace/pwlibs python3 scripts/make_og.py   # 공유 카드
 ```
 

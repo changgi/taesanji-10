@@ -34,7 +34,7 @@
 | 라이브 링크 10개 href = `https://changgi.github.io/<slug>/` | 10/10 | `tests/e2e_ui.py` |
 | 그룹 거르기 | 기록·기록관리 4 · 소상공인 2 · 복지·학교·행정 4 · 전체 10 | `tests/e2e_ui.py` |
 | ui-craft (harness) | **100.0 A+** (core 6/6 · extended 9/9 · gate 통과) | `docs/ui-craft-local.json` |
-| 화면 품질 점검 | 31/31 · 100.0 A+ · 대비 최저 7.79:1 | `docs/ui-craft-local.json` |
+| 화면 품질 점검 | 31/31 · 100.0 A+ · 대비 최저 7.79:1 | `docs/ui-audit-local.json` |
 | 390px · 375px · 320px 가로 넘침 | 0px (3/3) | `tests/ui_audit.py` · `tests/e2e_ui.py` |
 | `innerHTML` · `outerHTML` · `document.write` · `eval` 사용 | 0 | `tests/test_projects.py` 정적 검사 |
 | slop_scan (Unslop 9단계) | fail 0 · warn 0 (info 3: 알약 반지름) | `docs/slop-scan.json` |

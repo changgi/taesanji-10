@@ -29,7 +29,7 @@
 ## 문서 (doc)
 
 - [ ] README의 제목·전→후 수치가 `data/projects.json`과 같은지 확인한다(`verify_doc_sync.py`).
-- [ ] `DESIGN.md`의 대비·글씨 크기 값이 `docs/ui-craft-local.json`의 실측과 같은지 본다.
+- [ ] `DESIGN.md`의 대비·글씨 크기 값이 `docs/ui-audit-local.json`의 실측과 같은지 본다.
 - [ ] "가상 시나리오 실측 · 시간 모델, 실사용자 수 아님" 문구가 README·화면·BENCHMARK_REPORT에 남아 있는지 확인한다.
 
 ## 의존성·보안 (dependency / secret)
