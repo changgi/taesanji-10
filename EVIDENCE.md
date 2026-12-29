@@ -11,13 +11,17 @@
 | 화면 E2E (Chromium) | `LD_LIBRARY_PATH=/workspace/pwlibs python3 tests/e2e_ui.py --base http://127.0.0.1:8810 --shots docs/screenshots` | 93/93 통과 |
 | 화면 품질 점검 | `LD_LIBRARY_PATH=/workspace/pwlibs python3 tests/ui_audit.py --base http://127.0.0.1:8810 --out docs/ui-craft-local.json` | 31/31 · 100.0 A+ |
 | ui-craft harness (로컬) | `python3 ui-craft-harness/scripts/audit_ui_craft.py --url http://127.0.0.1:8810/ --gate --json docs/ui-craft-local.json` | 100.0 A+ · core 6/6 · ext 9/9 · gate 통과 |
-| ui-craft harness (라이브) | `python3 ui-craft-harness/scripts/audit_ui_craft.py --url https://changgi.github.io/taesanji-10/ --gate --json docs/ui-craft-live.json` | (배포 후 기록) |
+| ui-craft harness (라이브) | `python3 ui-craft-harness/scripts/audit_ui_craft.py --url https://changgi.github.io/taesanji-10/ --gate --json docs/ui-craft-live.json` | 100.0 A+ · core 6/6 · ext 9/9 · gate 통과 |
+| 화면 E2E (라이브) | `python3 tests/e2e_ui.py --base https://changgi.github.io/taesanji-10 --json docs/screenshots/e2e-results-live.json` | 93/93 통과 |
+| 화면 품질 점검 (라이브) | `python3 tests/ui_audit.py --base https://changgi.github.io/taesanji-10 --out docs/ui-audit-live.json` | 31/31 · 100.0 A+ |
 | slop_scan | `python3 ui-craft-harness/scripts/slop_scan.py check --path . --gate --json docs/slop-scan.json` | fail 0 · warn 0 (info 3) |
 | 저장소 표준 lint | `repo_standard.py lint --project . --json .verify/lint.json --md .verify/lint.md` | RS-1~RS-10 100.0 |
 | verify 레시피 실행 | `repo_standard.py run --project . --out .verify` | PASS (6/6 · 준비 209ms) |
 | NextSAST | `python3 main.py scan --path <clean copy> --enable-agents --enable-predictive` | C0 · H0 · M0 · L0 (`docs/nextsast.json`) |
-| 라이브 | `curl -s -o /dev/null -w "%{http_code}" https://changgi.github.io/taesanji-10/` | (배포 후 기록) |
-| GitHub Actions CI | `.github/workflows/ci.yml` (push main) | (배포 후 기록) |
+| 라이브 | `curl -s -o /dev/null -w "%{http_code}" https://changgi.github.io/taesanji-10/` | **200** (index·data·app.js·styles.css·og-cover.png 모두 200) |
+| 10개 프로젝트 라이브 | `curl` 10개 URL | 10/10 HTTP 200 (2026-12-29) |
+| GitHub Actions CI | `.github/workflows/ci.yml` (push main) | **success** (run 52481781162 · `6d64f80`) |
+| Pages build | GitHub Pages main / root | **success** (run 52481830617) |
 
 ## 2. 화면 시험 (tests/e2e_ui.py · 93/93)
 

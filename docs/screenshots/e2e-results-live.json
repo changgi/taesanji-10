@@ -1,0 +1,471 @@
+{
+ "passed": 93,
+ "total": 93,
+ "checks": [
+  {
+   "name": "HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "h1 하나",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "h1 제목",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 10개",
+   "ok": true,
+   "detail": "10"
+  },
+  {
+   "name": "카드 순서 = 데이터 순서",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 1 제목",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 1 훅",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 1 전→후 수치",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 1 실측 표기",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 1 라이브 링크",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 1 저장소 링크",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 1 rel=noopener",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 2 제목",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 2 훅",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 2 전→후 수치",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 2 실측 표기",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 2 라이브 링크",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 2 저장소 링크",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 2 rel=noopener",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 3 제목",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 3 훅",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 3 전→후 수치",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 3 실측 표기",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 3 라이브 링크",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 3 저장소 링크",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 3 rel=noopener",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 4 제목",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 4 훅",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 4 전→후 수치",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 4 실측 표기",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 4 라이브 링크",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 4 저장소 링크",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 4 rel=noopener",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 5 제목",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 5 훅",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 5 전→후 수치",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 5 실측 표기",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 5 라이브 링크",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 5 저장소 링크",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 5 rel=noopener",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 6 제목",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 6 훅",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 6 전→후 수치",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 6 실측 표기",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 6 라이브 링크",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 6 저장소 링크",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 6 rel=noopener",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 7 제목",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 7 훅",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 7 전→후 수치",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 7 실측 표기",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 7 라이브 링크",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 7 저장소 링크",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 7 rel=noopener",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 8 제목",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 8 훅",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 8 전→후 수치",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 8 실측 표기",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 8 라이브 링크",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 8 저장소 링크",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 8 rel=noopener",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 9 제목",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 9 훅",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 9 전→후 수치",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 9 실측 표기",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 9 라이브 링크",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 9 저장소 링크",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 9 rel=noopener",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 10 제목",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 10 훅",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 10 전→후 수치",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 10 실측 표기",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 10 라이브 링크",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 10 저장소 링크",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "카드 10 rel=noopener",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "처음 개수 표시",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "필터 기록·기록관리 = 4",
+   "ok": true,
+   "detail": "4"
+  },
+  {
+   "name": "개수 표시 4",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "aria-pressed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "필터 소상공인 = 2",
+   "ok": true,
+   "detail": "2"
+  },
+  {
+   "name": "필터 복지·학교·행정 = 4",
+   "ok": true,
+   "detail": "4"
+  },
+  {
+   "name": "필터 전체 = 10",
+   "ok": true,
+   "detail": "10"
+  },
+  {
+   "name": "콘솔 오류 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "1366px 넘침 0",
+   "ok": true,
+   "detail": "1366/1366"
+  },
+  {
+   "name": "390px 가로 넘침 0",
+   "ok": true,
+   "detail": "390/390"
+  },
+  {
+   "name": "390px 터치 대상 ≥44px",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "390px 콘솔 오류 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "375px 가로 넘침 0",
+   "ok": true,
+   "detail": "375/375"
+  },
+  {
+   "name": "375px 터치 대상 ≥44px",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "375px 콘솔 오류 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "320px 가로 넘침 0",
+   "ok": true,
+   "detail": "320/320"
+  },
+  {
+   "name": "320px 터치 대상 ≥44px",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "320px 콘솔 오류 0",
+   "ok": true,
+   "detail": "[]"
+  }
+ ]
+}

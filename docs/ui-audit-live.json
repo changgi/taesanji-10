@@ -1,0 +1,292 @@
+{
+ "version": "ui-craft-local.v1",
+ "target": "https://changgi.github.io/taesanji-10/",
+ "score": 100.0,
+ "grade": "A+",
+ "passed": 31,
+ "total": 31,
+ "checks": [
+  {
+   "key": "http_200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "key": "single_h1",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "key": "has_footer",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "key": "lang_ko",
+   "ok": true,
+   "detail": "ko"
+  },
+  {
+   "key": "viewport_meta",
+   "ok": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "key": "title_len",
+   "ok": true,
+   "detail": "29자"
+  },
+  {
+   "key": "description",
+   "ok": true,
+   "detail": "105자"
+  },
+  {
+   "key": "theme_color",
+   "ok": true,
+   "detail": "#1f3a32"
+  },
+  {
+   "key": "og_image",
+   "ok": true,
+   "detail": "https://changgi.github.io/taesanji-10/docs/screenshots/og-co"
+  },
+  {
+   "key": "canonical",
+   "ok": true,
+   "detail": "https://changgi.github.io/taesanji-10/"
+  },
+  {
+   "key": "twitter_card",
+   "ok": true,
+   "detail": "summary_large_image"
+  },
+  {
+   "key": "favicon",
+   "ok": true,
+   "detail": "True"
+  },
+  {
+   "key": "skip_link",
+   "ok": true,
+   "detail": "True"
+  },
+  {
+   "key": "img_alt",
+   "ok": true,
+   "detail": "0 img"
+  },
+  {
+   "key": "prefers_reduced_motion",
+   "ok": true,
+   "detail": "있음"
+  },
+  {
+   "key": "focus_visible",
+   "ok": true,
+   "detail": "있음"
+  },
+  {
+   "key": "no_transition_all",
+   "ok": true,
+   "detail": "없음"
+  },
+  {
+   "key": "touch_action",
+   "ok": true,
+   "detail": "manipulation"
+  },
+  {
+   "key": "cards_10",
+   "ok": true,
+   "detail": "10"
+  },
+  {
+   "key": "card_basis_10",
+   "ok": true,
+   "detail": "10"
+  },
+  {
+   "key": "live_links_10",
+   "ok": true,
+   "detail": "10"
+  },
+  {
+   "key": "console_errors_0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "key": "contrast_aa",
+   "ok": true,
+   "detail": "최저 7.79:1 · 4.5 미만 0개 "
+  },
+  {
+   "key": "text_min_15px",
+   "ok": true,
+   "detail": "0건"
+  },
+  {
+   "key": "base_font_18",
+   "ok": true,
+   "detail": "18px"
+  },
+  {
+   "key": "h1_font_28",
+   "ok": true,
+   "detail": "54px"
+  },
+  {
+   "key": "hook_font_16",
+   "ok": true,
+   "detail": "18px"
+  },
+  {
+   "key": "touch_44",
+   "ok": true,
+   "detail": "0건"
+  },
+  {
+   "key": "overflow_390",
+   "ok": true,
+   "detail": "390/390"
+  },
+  {
+   "key": "overflow_375",
+   "ok": true,
+   "detail": "375/375"
+  },
+  {
+   "key": "overflow_320",
+   "ok": true,
+   "detail": "320/320"
+  }
+ ],
+ "contrast_rows": [
+  {
+   "sel": "h1",
+   "ratio": 14.56,
+   "fontSize": 54
+  },
+  {
+   "sel": ".lead",
+   "ratio": 7.79,
+   "fontSize": 21.24
+  },
+  {
+   "sel": ".basis-banner",
+   "ratio": 15.31,
+   "fontSize": 18
+  },
+  {
+   "sel": ".basis-banner span",
+   "ratio": 8.18,
+   "fontSize": 17.1
+  },
+  {
+   "sel": ".eyebrow",
+   "ratio": 10.91,
+   "fontSize": 16.2
+  },
+  {
+   "sel": ".summary-row b",
+   "ratio": 12.08,
+   "fontSize": 28.8
+  },
+  {
+   "sel": ".summary-row span",
+   "ratio": 8.18,
+   "fontSize": 17.1
+  },
+  {
+   "sel": ".count",
+   "ratio": 7.79,
+   "fontSize": 18
+  },
+  {
+   "sel": ".filter-chip",
+   "ratio": 10.91,
+   "fontSize": 18
+  },
+  {
+   "sel": ".card-num",
+   "ratio": 7.85,
+   "fontSize": 27
+  },
+  {
+   "sel": ".card-group",
+   "ratio": 10.26,
+   "fontSize": 15.48
+  },
+  {
+   "sel": ".card-title",
+   "ratio": 15.31,
+   "fontSize": 21.96
+  },
+  {
+   "sel": ".card-sub",
+   "ratio": 8.48,
+   "fontSize": 17.64
+  },
+  {
+   "sel": ".card-person",
+   "ratio": 12.08,
+   "fontSize": 17.1
+  },
+  {
+   "sel": ".card-hook",
+   "ratio": 15.31,
+   "fontSize": 18
+  },
+  {
+   "sel": ".stat dt",
+   "ratio": 8.18,
+   "fontSize": 16.2
+  },
+  {
+   "sel": ".stat dd",
+   "ratio": 15.31,
+   "fontSize": 18.36
+  },
+  {
+   "sel": ".card-basis",
+   "ratio": 7.85,
+   "fontSize": 15.48
+  },
+  {
+   "sel": ".btn-primary",
+   "ratio": 10.91,
+   "fontSize": 17.64
+  },
+  {
+   "sel": ".btn-ghost",
+   "ratio": 12.08,
+   "fontSize": 17.64
+  },
+  {
+   "sel": ".site-head nav a",
+   "ratio": 11.5,
+   "fontSize": 17.64
+  },
+  {
+   "sel": ".site-foot p",
+   "ratio": 7.79,
+   "fontSize": 17.1
+  },
+  {
+   "sel": ".guide-list b",
+   "ratio": 12.08,
+   "fontSize": 18
+  },
+  {
+   "sel": ".spec-list li",
+   "ratio": 14.56,
+   "fontSize": 18
+  }
+ ],
+ "font_sizes": {
+  "body": 18,
+  "h1": 54,
+  "hook": 18
+ }
+}
