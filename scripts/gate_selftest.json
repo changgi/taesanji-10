@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "_note": "게이트 결함 주입 자기시험 스펙 — taesanji-10. 게이트는 허브 데이터·페이지 규격 단위 시험(tests/test_projects.py — 10개 프로젝트 데이터·innerHTML 금지·외부 요청 0).",
+  "root": "..",
+  "timeout": 120,
+  "cases": [
+    {
+      "id": "clean-tests",
+      "why": "망가뜨리지 않은 상태에서 단위 시험이 초록인가",
+      "mutations": [],
+      "gate": "{py} -m unittest discover -s tests -p \"test_*.py\"",
+      "expect": {
+        "exit": "zero"
+      }
+    },
+    {
+      "id": "innerhtml-reintroduced",
+      "why": "app.js 에 innerHTML 사용을 다시 넣으면(XSS 소지 회귀) 단위 시험이 멈추는가",
+      "mutations": [
+        {
+          "file": "app/app.js",
+          "append": "\nwindow.__leak = document.body.innerHTML;\n"
+        }
+      ],
+      "gate": "{py} -m unittest discover -s tests -p \"test_*.py\"",
+      "expect": {
+        "exit": "nonzero"
+      }
+    },
+    {
+      "id": "stats-arrow-removed",
+      "why": "프로젝트 통계의 Before→After 화살표를 빼면(before/after 표기 규격 위반) 단위 시험이 멈추는가",
+      "mutations": [
+        {
+          "file": "data/projects.json",
+          "find": "→",
+          "replace": "-"
+        }
+      ],
+      "gate": "{py} -m unittest discover -s tests -p \"test_*.py\"",
+      "expect": {
+        "exit": "nonzero"
+      }
+    },
+    {
+      "id": "live-link-downgraded",
+      "why": "라이브 링크를 http 로 바꾸면(https 링크 규격 위반) 단위 시험이 멈추는가",
+      "mutations": [
+        {
+          "file": "data/projects.json",
+          "find": "\"live\": \"https://changgi.github.io/malro-sincheongseo/\"",
+          "replace": "\"live\": \"http://changgi.github.io/malro-sincheongseo/\""
+        }
+      ],
+      "gate": "{py} -m unittest discover -s tests -p \"test_*.py\"",
+      "expect": {
+        "exit": "nonzero"
+      }
+    }
+  ]
+}
